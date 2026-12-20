@@ -1,8 +1,3 @@
-# 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
-
-> [!CAUTION]
-> **Please don't play in VR yet. In version 0.1.0 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. We will say here when it is fixed. This is only about VR: without a headset nothing changes.**
-
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
@@ -112,7 +107,7 @@ What you earn stays with you, match after match.
 
 ## Play it in VR
 
-# 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
+### 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
 
 > [!CAUTION]
 > **Please don't play in VR yet. In version 0.1.0 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. We will say here when it is fixed. This is only about VR: without a headset nothing changes.**
