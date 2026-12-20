@@ -1,14 +1,14 @@
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
-<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.3.jar">⬇ Download the mod</a></h3>
+<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.4.jar">⬇ Download the mod</a></h3>
 <p align="center"><a href="https://the-unraveled.com">Website</a> · <a href="https://the-unraveled.com/play/">How to play</a> · <a href="https://the-unraveled.com/progress/">Progress</a> · <a href="https://weaverlume.com/contact/">Write to us</a></p>
 
 | On this page | |
 |---|---|
 | [Download](#download) | The launcher or the mod file |
 | [Mod Edition](#mod-edition) | Two maps inside Minecraft: Java Edition |
-| [Play it in VR](#play-it-in-vr) | An early trial, repaired in 0.1.3 |
+| [Play it in VR](#play-it-in-vr) | From start to finish, every gun loaded by hand |
 | [The launcher](#the-launcher) | Nothing to set up |
 | [The game](#the-game) | Our own engine, being built |
 | [What comes out of the dark](#what-comes-out-of-the-dark) | Who you are up against |
@@ -33,7 +33,7 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 
 | | The launcher | The mod file |
 |---|---|---|
-| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.3.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.3.jar)** |
+| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.4.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.4.jar)** |
 | Best for | Most players. Nothing to set up. | You want to stay signed in, in the Minecraft Launcher you have. |
 | Size | 302 MB, and about 700 MB more at the first start | 299 MB, everything inside |
 | Runs on | Windows 10 or 11, 64-bit | Minecraft 26.3 with Fabric, NeoForge, Forge or Quilt. Mac and Linux are not tested. |
@@ -111,24 +111,25 @@ What you earn stays with you, match after match.
 - **Mini-map and big map.** They draw themselves, floor by floor. Mark what you see for the whole team.
 - **Full controller support.** Switch at any time, with gyro, light and triggers on PlayStation pads.
 - **Build your own maps.** The Loom is our map editor, in the game.
-- **[VR is an early trial](#play-it-in-vr).** It is made for PC headsets.
+- **[Play it in VR](#play-it-in-vr).** From start to finish on a PC headset, with every gun loaded by hand.
 - **Free.** We sell nothing in it and show no ads.
 
 ## Play it in VR
 
-VR is built into Mod Edition for PC headsets, and since version 0.1.3 it works with our own guns again. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
+VR is built into Mod Edition for PC headsets, and you can play it from start to finish. Every gun is in your own hands and loads the way it really would. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
 
 - **Your own hands.** Hold the gun in one hand and steady it with the other. With both hands on it, it kicks less and points where your hands point.
-- **Magazines you change yourself.** Pull the old one out and push in a fresh one from your hip. In a hurry? Knock the old one out with the new one. Every magazine remembers how many rounds are left in it, and dropped ones tumble across the floor.
-- **Weapons on your body.** They hang at your hip and over your shoulders. Reach for one and it's in your hand. Turn a gun to your eyes and you can read its ammo on the side.
+- **Every gun loaded by hand.** Pull the old magazine out, push in a fresh one from your hip and rack the gun where it is really racked. Work the pump, the lever or the bolt, break open a double barrel, fill a revolver. On a belt-fed machine gun you open the cover, change the box, lay the belt in, lock the top down and rack it. A small label on the gun shows the next step, and one setting gives you a reload button instead.
+- **Weapons on your body.** Every weapon has its own place: one gun at your right hip, one over your shoulder and, with the Armory Knot, a third at your left hip. The staff and the EX-03 hang on your back at their full size, and you hold them with both hands. Turn a gun to your eyes and you can read its ammo on the side.
 - **The world by hand.** Pull the levers down. Turn the valves hand over hand. Lift doors or pull them apart, push debris over and tear knots open.
 - **Reach out and take it.** Grab parts, weapons off the wall, ziplines and a fallen teammate. Poke the lift's button. Reach for R.E.E.L.-1 and it comes to your hand.
 - **Throw, stab, shove.** Swing your arm and let go, and a grenade flies the way you threw it. Draw the knife from your chest. Block and bash with the WovenGuard.
 - **No flat screen.** The map, your health and your ammo hang around you in the room. Marks stand in the world itself, and you can read your health off your forearm like a watch.
 - **Easy or real.** Three presets: Comfortable, Balanced and Realistic. Turning, recoil, reloading, throwing and more can each be set on their own.
+- **Smoother since 0.1.4.** The game now prepares the world once for both eyes instead of twice, which takes a lot of work off your processor. VR follows your graphics setting, OpenGL or Vulkan.
 - **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset. Raise your left hand to see what every button does.
 
-> **Honestly:** VR is an early trial. In versions 0.1.0 to 0.1.2 it was broken; 0.1.3 repairs the magazines, the hands on the guns and the scopes. We checked the repair on all 88 weapons with a pretend headset, not yet in a real one. Guns without a magazine reload with the button, and scopes don't zoom in VR yet. We have worn VR only on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. Over Wi-Fi there can be lag. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
+> **Honestly:** Zeref843, who makes the game, has played this version from start to finish in a headset. That was one player on one PC, with a Quest 3 through SteamVR and OpenGL. Vulkan we have checked only with a pretend headset. Other headsets are not tested, and neither is a match between someone in a headset and someone without. Scopes don't zoom in VR yet. Over Wi-Fi there can be lag, and a busy graphics card makes it worse. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
 
 ## The launcher
 
@@ -189,7 +190,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 Minecraft can't load any mod on its own. It needs a small free program called a mod loader, once. That is the only other thing you install.
 
-1. Download **unraveled-0.1.3.jar**.
+1. Download **unraveled-0.1.4.jar**.
 2. Get one loader for **Minecraft 26.3** and run its installer. If you don't know which, take [Fabric](https://fabricmc.net/use/installer/): choose 26.3 and press Install. [NeoForge](https://neoforged.net/), Forge and Quilt work just as well. You do **not** need Fabric API.
 3. Press the Windows key and R together, type `%appdata%\.minecraft` and press Enter. Open the folder **mods** there, or make one with that name.
 4. Put our file into it. If other mods are in there, move them somewhere else first. It should be the only file.
@@ -211,7 +212,7 @@ We never see your password. Our launcher forgets your sign-in the moment you clo
 
 ## Progress
 
-<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament rebuilt: the place, the rounds, its machines<br>✅ The Unraveled, the Frayed, the Hunt, the Thermal Subject and the Needle Matriarch<br>✅ The four characters and all 88 weapons<br>🧵 Menus and screens, drawn anew<br>▫️ Full movement, voices, music and the story quest tied together<br>▫️ The Vanguard, the Spindle Warden's last pieces and the special weapons<br>▫️ A first version to play from start to end<br>▫️ Mourning Relay<br>▫️ Accounts, online play and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>▫️ Chapter III<br>▫️ VR, finished</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>🧵 Asking for permission to keep you signed in<br>✅ First release<br>▫️ Sign in once and stay signed in</td></tr></table>
+<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament rebuilt: the place, the rounds, its machines<br>✅ The Unraveled, the Frayed, the Hunt, the Thermal Subject and the Needle Matriarch<br>✅ The four characters and all 88 weapons<br>🧵 Menus and screens, drawn anew<br>▫️ Full movement, voices, music and the story quest tied together<br>▫️ The Vanguard, the Spindle Warden's last pieces and the special weapons<br>▫️ A first version to play from start to end<br>▫️ Mourning Relay<br>▫️ Accounts, online play and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>✅ VR from start to finish on a PC headset<br>▫️ Chapter III<br>▫️ VR on more headsets, scopes that zoom</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>🧵 Asking for permission to keep you signed in<br>✅ First release<br>▫️ Sign in once and stay signed in</td></tr></table>
 
 ✅ done · 🧵 being worked on · ▫️ later. No dates until we're sure of them.
 
