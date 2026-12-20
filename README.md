@@ -109,14 +109,17 @@ What you earn stays with you, match after match.
 
 Got a PC headset? VR is built into Mod Edition. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
 
-- **Your own hands.** Hold the gun in your hand and steady it with the other. Pull the magazine out, take a fresh one from your hip, push it in. Weapons hang at your hip and over your shoulders.
-- **The world by hand.** Pull the levers down. Turn the valves. Lift doors, push debris over, tear knots apart, and grab parts and weapons off the wall.
-- **Throw it, stab it.** Swing your arm and let go, and a grenade flies the way you threw it. The knife hangs on your chest.
-- **No flat screen.** The map, your health and your ammo hang around you in the room, and marks stand in the world itself.
-- **Easy or real.** Three presets, from Comfortable to Realistic. Turning, recoil, reloading and more can each be set on their own.
-- **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset.
+- **Your own hands.** Hold the gun in one hand and steady it with the other. With both hands on it, it kicks less and points where your hands point.
+- **Magazines you change yourself.** Pull the old one out and push in a fresh one from your hip. In a hurry? Knock the old one out with the new one. Every magazine remembers how many rounds are left in it, and dropped ones tumble across the floor.
+- **Weapons on your body.** They hang at your hip and over your shoulders. Reach for one and it's in your hand. Turn a gun to your eyes and you can read its ammo on the side.
+- **The world by hand.** Pull the levers down. Turn the valves hand over hand. Lift doors or pull them apart, push debris over and tear knots open.
+- **Reach out and take it.** Grab parts, weapons off the wall, ziplines and a fallen teammate. Poke the lift's button. Reach for R.E.E.L.-1 and it comes to your hand.
+- **Throw, stab, shove.** Swing your arm and let go, and a grenade flies the way you threw it. Draw the knife from your chest. Block and bash with the WovenGuard.
+- **No flat screen.** The map, your health and your ammo hang around you in the room. Marks stand in the world itself, and you can read your health off your forearm like a watch.
+- **Easy or real.** Three presets: Comfortable, Balanced and Realistic. Turning, recoil, reloading, throwing and more can each be set on their own.
+- **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset. Raise your left hand to see what every button does.
 
-> **Honestly:** VR is an early trial. We have worn it on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. Parts of it are unfinished, our newest weapons haven't been worn in it yet, and some weapons only reload with the button. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
+> **Honestly:** VR is an early trial. We have worn it on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. Parts of it are unfinished, we don't know yet how all our new guns behave in it, and some weapons only reload with the button. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
 
 ## The launcher
 
