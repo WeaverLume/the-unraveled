@@ -1,14 +1,14 @@
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
-<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.2.jar">⬇ Download the mod</a></h3>
+<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.3.jar">⬇ Download the mod</a></h3>
 <p align="center"><a href="https://the-unraveled.com">Website</a> · <a href="https://the-unraveled.com/play/">How to play</a> · <a href="https://the-unraveled.com/progress/">Progress</a> · <a href="https://weaverlume.com/contact/">Write to us</a></p>
 
 | On this page | |
 |---|---|
 | [Download](#download) | The launcher or the mod file |
 | [Mod Edition](#mod-edition) | Two maps inside Minecraft: Java Edition |
-| [Play it in VR](#play-it-in-vr) | **Broken right now** |
+| [Play it in VR](#play-it-in-vr) | An early trial, repaired in 0.1.3 |
 | [The launcher](#the-launcher) | Nothing to set up |
 | [The game](#the-game) | Our own engine, being built |
 | [What comes out of the dark](#what-comes-out-of-the-dark) | Who you are up against |
@@ -33,7 +33,7 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 
 | | The launcher | The mod file |
 |---|---|---|
-| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.2.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.2.jar)** |
+| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.3.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.3.jar)** |
 | Best for | Most players. Nothing to set up. | You want to stay signed in, in the Minecraft Launcher you have. |
 | Size | 302 MB, and about 700 MB more at the first start | 299 MB, everything inside |
 | Runs on | Windows 10 or 11, 64-bit | Minecraft 26.3 with Fabric, NeoForge, Forge or Quilt. Mac and Linux are not tested. |
@@ -111,17 +111,12 @@ What you earn stays with you, match after match.
 - **Mini-map and big map.** They draw themselves, floor by floor. Mark what you see for the whole team.
 - **Full controller support.** Switch at any time, with gyro, light and triggers on PlayStation pads.
 - **Build your own maps.** The Loom is our map editor, in the game.
-- **[VR is broken right now](#play-it-in-vr).** It is made for PC headsets.
+- **[VR is an early trial](#play-it-in-vr).** It is made for PC headsets.
 - **Free.** We sell nothing in it and show no ads.
 
 ## Play it in VR
 
-### 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
-
-> [!CAUTION]
-> **Please don't play in VR yet. In versions 0.1.0 to 0.1.2 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. VR will be fixed within the next 48 hours (written December 19, 2026). This is only about VR: without a headset nothing changes.**
-
-This is what VR is made to be. It is not there yet: see the warning. VR is built into Mod Edition for PC headsets. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
+VR is built into Mod Edition for PC headsets, and since version 0.1.3 it works with our own guns again. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
 
 - **Your own hands.** Hold the gun in one hand and steady it with the other. With both hands on it, it kicks less and points where your hands point.
 - **Magazines you change yourself.** Pull the old one out and push in a fresh one from your hip. In a hurry? Knock the old one out with the new one. Every magazine remembers how many rounds are left in it, and dropped ones tumble across the floor.
@@ -133,7 +128,7 @@ This is what VR is made to be. It is not there yet: see the warning. VR is built
 - **Easy or real.** Three presets: Comfortable, Balanced and Realistic. Turning, recoil, reloading, throwing and more can each be set on their own.
 - **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset. Raise your left hand to see what every button does.
 
-> **Honestly:** VR is an early trial. We have worn it on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. We tried eight of our new guns with a pretend headset: all of them shoot and reload with the button, none could be reloaded by hand. The others aren't checked yet. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
+> **Honestly:** VR is an early trial. In versions 0.1.0 to 0.1.2 it was broken; 0.1.3 repairs the magazines, the hands on the guns and the scopes. We checked the repair on all 88 weapons with a pretend headset, not yet in a real one. Guns without a magazine reload with the button, and scopes don't zoom in VR yet. We have worn VR only on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. Over Wi-Fi there can be lag. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
 
 ## The launcher
 
@@ -194,7 +189,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 Minecraft can't load any mod on its own. It needs a small free program called a mod loader, once. That is the only other thing you install.
 
-1. Download **unraveled-0.1.2.jar**.
+1. Download **unraveled-0.1.3.jar**.
 2. Get one loader for **Minecraft 26.3** and run its installer. If you don't know which, take [Fabric](https://fabricmc.net/use/installer/): choose 26.3 and press Install. [NeoForge](https://neoforged.net/), Forge and Quilt work just as well. You do **not** need Fabric API.
 3. Press the Windows key and R together, type `%appdata%\.minecraft` and press Enter. Open the folder **mods** there, or make one with that name.
 4. Put our file into it. If other mods are in there, move them somewhere else first. It should be the only file.
