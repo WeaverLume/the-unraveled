@@ -110,7 +110,7 @@ What you earn stays with you, match after match.
 ### 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
 
 > [!CAUTION]
-> **Please don't play in VR yet. In version 0.1.0 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. We will say here when it is fixed. This is only about VR: without a headset nothing changes.**
+> **Please don't play in VR yet. In version 0.1.0 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. VR will be fixed within the next 48 hours (written December 19, 2026). This is only about VR: without a headset nothing changes.**
 
 This is what VR is made to be. It is not there yet: see the warning. VR is built into Mod Edition for PC headsets. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
 
