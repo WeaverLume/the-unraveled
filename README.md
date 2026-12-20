@@ -1,3 +1,8 @@
+# 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
+
+> [!CAUTION]
+> **Please don't play in VR yet. In version 0.1.0 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. We will say here when it is fixed. This is only about VR: without a headset nothing changes.**
+
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
@@ -8,7 +13,7 @@
 |---|---|
 | [Download](#download) | The launcher or the mod file |
 | [Mod Edition](#mod-edition) | Two maps inside Minecraft: Java Edition |
-| [Play it in VR](#play-it-in-vr) | Built in, an early trial |
+| [Play it in VR](#play-it-in-vr) | **Broken right now** |
 | [The launcher](#the-launcher) | Nothing to set up |
 | [The game](#the-game) | Our own engine, being built |
 | [What comes out of the dark](#what-comes-out-of-the-dark) | Who you are up against |
@@ -102,12 +107,17 @@ What you earn stays with you, match after match.
 - **Mini-map and big map.** They draw themselves, floor by floor. Mark what you see for the whole team.
 - **Full controller support.** Switch at any time, with gyro, light and triggers on PlayStation pads.
 - **Build your own maps.** The Loom is our map editor, in the game.
-- **[VR, an early trial](#play-it-in-vr)** on a PC headset.
+- **[VR is broken right now](#play-it-in-vr).** It is made for PC headsets.
 - **Free.** We sell nothing in it and show no ads.
 
 ## Play it in VR
 
-Got a PC headset? VR is built into Mod Edition. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
+# 🛑 VR IS BROKEN DUE TO OUR OWN STUPIDITY
+
+> [!CAUTION]
+> **Please don't play in VR yet. In version 0.1.0 you can't change a gun's magazine by hand, and no hand is drawn holding the gun. We will say here when it is fixed. This is only about VR: without a headset nothing changes.**
+
+This is what VR is made to be. It is not there yet: see the warning. VR is built into Mod Edition for PC headsets. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
 
 - **Your own hands.** Hold the gun in one hand and steady it with the other. With both hands on it, it kicks less and points where your hands point.
 - **Magazines you change yourself.** Pull the old one out and push in a fresh one from your hip. In a hurry? Knock the old one out with the new one. Every magazine remembers how many rounds are left in it, and dropped ones tumble across the floor.
@@ -119,7 +129,7 @@ Got a PC headset? VR is built into Mod Edition. You don't need another VR mod, a
 - **Easy or real.** Three presets: Comfortable, Balanced and Realistic. Turning, recoil, reloading, throwing and more can each be set on their own.
 - **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset. Raise your left hand to see what every button does.
 
-> **Honestly:** VR is an early trial. We have worn it on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. Parts of it are unfinished, we don't know yet how all our new guns behave in it, and some weapons only reload with the button. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
+> **Honestly:** VR is an early trial. We have worn it on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. We tried eight of our new guns with a pretend headset: all of them shoot and reload with the button, none could be reloaded by hand. The others aren't checked yet. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
 
 ## The launcher
 
