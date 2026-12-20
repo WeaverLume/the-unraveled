@@ -8,6 +8,7 @@
 |---|---|
 | [Download](#download) | The launcher or the mod file |
 | [Mod Edition](#mod-edition) | Two maps inside Minecraft: Java Edition |
+| [Play it in VR](#play-it-in-vr) | Built in, an early trial |
 | [The launcher](#the-launcher) | Nothing to set up |
 | [The game](#the-game) | Our own engine, being built |
 | [What comes out of the dark](#what-comes-out-of-the-dark) | Who you are up against |
@@ -101,8 +102,21 @@ What you earn stays with you, match after match.
 - **Mini-map and big map.** They draw themselves, floor by floor. Mark what you see for the whole team.
 - **Full controller support.** Switch at any time, with gyro, light and triggers on PlayStation pads.
 - **Build your own maps.** The Loom is our map editor, in the game.
-- **VR, an early trial** on a PC headset. Parts of it are unfinished.
+- **[VR, an early trial](#play-it-in-vr)** on a PC headset.
 - **Free.** We sell nothing in it and show no ads.
+
+## Play it in VR
+
+Got a PC headset? VR is built into Mod Edition. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
+
+- **Your own hands.** Hold the gun in your hand and steady it with the other. Pull the magazine out, take a fresh one from your hip, push it in. Weapons hang at your hip and over your shoulders.
+- **The world by hand.** Pull the levers down. Turn the valves. Lift doors, push debris over, tear knots apart, and grab parts and weapons off the wall.
+- **Throw it, stab it.** Swing your arm and let go, and a grenade flies the way you threw it. The knife hangs on your chest.
+- **No flat screen.** The map, your health and your ammo hang around you in the room, and marks stand in the world itself.
+- **Easy or real.** Three presets, from Comfortable to Realistic. Turning, recoil, reloading and more can each be set on their own.
+- **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset.
+
+> **Honestly:** VR is an early trial. We have worn it on a Quest 3 through SteamVR; other headsets are not tested, and neither is a real match between someone in a headset and someone without. Parts of it are unfinished, our newest weapons haven't been worn in it yet, and some weapons only reload with the button. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
 
 ## The launcher
 
