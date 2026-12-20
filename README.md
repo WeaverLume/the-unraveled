@@ -18,6 +18,9 @@
 
 Two ways in. It is the same game in both, it is free, and both maps are inside.
 
+> [!WARNING]
+> **Flashing lights.** If you have epilepsy or are sensitive to flashing lights, please read this first. Flickering lamps, lightning, muzzle flashes, explosions and bright electrical effects happen throughout the game. There is no setting yet that turns all of them off.
+
 | | The launcher | The mod file |
 |---|---|---|
 | | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.0.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.0.jar)** |
