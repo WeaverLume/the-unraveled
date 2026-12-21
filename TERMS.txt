@@ -1,0 +1,113 @@
+THE UNRAVELED - END-USER TERMS (version 1.0)
+
+DRAFT FOR LEGAL REVIEW. This text was written by the project team, not by a lawyer.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+© 2026 Zeref843 (WeaverLume Studios). All rights reserved.
+
+In these terms, "we" and "us" mean Zeref843, the copyright holder, who publishes The Unraveled as WeaverLume Studios.
+The Unraveled is made by Zeref843 with Claude (an AI by Anthropic), ChatGPT (an AI by OpenAI) and NEXUS (our own AI).
+
+The Unraveled ("the Software") is what we release under that name for Minecraft: Java Edition: our launcher, the mod
+with its VR mode, our headset app for Meta Quest, our mod loader, and their maps, weapons, characters, art, models,
+sounds, music and text. A standalone game we may release later will come with its own terms.
+
+By installing or using the Software you accept these terms. If you do not accept them, do not install or use it.
+
+1. WHAT YOU NEED
+
+   The Software works only with a Microsoft account that owns or is licensed for Minecraft: Java Edition. Minecraft
+   itself is Mojang's and Microsoft's, and its use is governed by their own terms (the Minecraft End User License
+   Agreement and Usage Guidelines), not by these terms.
+
+2. WHAT YOU MAY DO
+
+   You may download the Software free of charge and use it on your own computers, alone or with friends, for your own
+   personal, non-commercial use.
+
+   You may record, stream and share videos, screenshots and pictures of the Software, including on channels that earn
+   money from advertising or donations, as long as:
+   a. you credit it as "The Unraveled by WeaverLume Studios", made by Zeref843 with Claude, ChatGPT and NEXUS;
+   b. you do not claim the Software, or anything in it, as your own; and
+   c. you do not charge for the Software or offer it for download yourself.
+
+3. WHAT YOU MAY NOT DO
+
+   Unless we allow it in writing, you may not:
+   a. sell, rent or charge for the Software, or for access to it;
+   b. share, re-host or redistribute the Software or any part of it, changed or unchanged. Point people to an
+      official download instead: the-unraveled.com and The Unraveled's page on GitHub, and its pages on CurseForge and
+      Modrinth once they are public there. A modpack or launcher that fetches the mod from its official CurseForge or
+      Modrinth page is not a redistribution;
+   c. take the Software's weapons, characters, art, models, sounds, music, maps or text and reuse them anywhere else;
+   d. remove or change these terms, the credits or the notices that come with the Software;
+   e. present the Software, or anything taken from it, as your own work.
+
+   Section 3 does not limit any right that the law gives you and that cannot be taken away by these terms.
+
+4. SIGNING IN AND YOUR DATA
+
+   Signing in. Our launcher and our headset app sign you in on Microsoft's own sign-in page. We never see your
+   password. The sign-in keys live only in the app's memory while it is open, are sent only to Microsoft, Xbox and
+   Minecraft's services to check that your account owns Minecraft and to play, and are gone when you close it.
+   They never reach us. While you play, Minecraft itself uses them with Mojang's services under Mojang's terms.
+
+   What stays on your computer. Everything is kept in the game folder you choose (normally %APPDATA%\The Unraveled):
+   Minecraft's files, the Java runtime, the mod, your Minecraft player name and public player id (so the launcher can
+   list your accounts), and, for each account, your progress, loadouts, settings, keys and your own maps. Minecraft
+   writes its own logs and crash reports there too. On a headset, the headset app keeps the same things on the
+   headset. Nothing of it is sent to us. Removing the game keeps your progress, maps and settings.
+
+   What we collect. Nothing: we run no account server, collect no statistics, show no ads in the Software and do no
+   tracking. Minecraft's own data collection is Mojang's, under Mojang's terms.
+
+   Where the launcher connects. Microsoft, Xbox and Minecraft's sign-in and account services; Mojang's servers, for
+   Minecraft and its Java runtime; Fabric's and Maven Central's servers, for the libraries the mod loader needs; and
+   The Unraveled's page on GitHub, for updates. The headset app connects to the same sign-in services and to
+   Mojang's servers. Those places can see your internet address, under their own terms.
+
+   Updates. When you press Play, the launcher checks GitHub for a newer version of the mod and of itself, and
+   installs it, so everyone plays the same version.
+
+   Playing with friends. One player's game is the host. If the host turns on "Let friends in", the game asks the
+   host's own router to open a way in (UPnP); it is off until turned on and closes again after an hour. Friends who
+   join connect straight to the host and can see the host's internet address.
+
+5. OTHER PEOPLE'S WORK
+
+   Some parts belong to others and keep their own licences, which these terms do not change:
+   - in the mod: the fonts Inter and Marcellus (SIL Open Font License), LWJGL, OpenXR, Opus and jsoncpp; their
+     licences are in the mod's licenses folder;
+   - in the headset app: the OpenXR loader, SDL, LWJGL, OpenJDK (GNU GPL v2 with the Classpath Exception), jsoncpp,
+     the fonts Inter and Marcellus, and small open libraries from the Termux project; their licences come with the
+     app. The headset app's sign-in and VR are our own;
+   - fetched by the launcher from their makers, not shipped by us: Mixin, MixinExtras, ASM, the Java runtime and
+     Minecraft itself.
+   Our models and art are made by us; some characters were brought to life from concept sheets drawn for us with
+   ChatGPT. Our sounds are our own, or our own mixes of recordings that are free for any use (CC0 or public
+   domain). Our songs and character voice lines were made by us with Suno.
+
+   Weapons carry the names of real-world firearms. Those names belong to their owners. The Software is not made,
+   approved or endorsed by any of them, and we have no connection with them.
+
+6. HEALTH
+
+   The Software has flashing lights. Some people can have seizures from flashing lights. In VR, take breaks, play
+   where you have room to move, and stop if you feel sick, dizzy or unwell.
+
+7. NO WARRANTY
+
+   The Software is provided "as is", without warranty of any kind, express or implied. Back up your worlds. To the
+   extent the law allows, we are not liable for any damage or loss arising from the Software or its use.
+
+8. ENDING
+
+   These terms end automatically if you break them. You must then stop using the Software and delete your copies.
+
+9. CHANGES
+
+   Later versions of the Software may come with a newer version of these terms, which then apply to them.
+
+Contact: https://weaverlume.com/contact/
+[Governing law: to be completed after legal review.]
