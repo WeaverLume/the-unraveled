@@ -1,4 +1,4 @@
-THE UNRAVELED - END-USER TERMS (version 1.0)
+THE UNRAVELED - END-USER TERMS (version 1.1)
 
 DRAFT FOR LEGAL REVIEW. This text was written by the project team, not by a lawyer.
 
@@ -64,11 +64,13 @@ By installing or using the Software you accept these terms. If you do not accept
 
    Where the launcher connects. Microsoft, Xbox and Minecraft's sign-in and account services; Mojang's servers, for
    Minecraft and its Java runtime; Fabric's and Maven Central's servers, for the libraries the mod loader needs; and
-   The Unraveled's page on GitHub, for updates. The headset app connects to the same sign-in services and to
-   Mojang's servers. Those places can see your internet address, under their own terms.
+   The Unraveled's page on GitHub, for updates, which the mod asks as well. The headset app connects to the same
+   sign-in services and to Mojang's servers. Those places can see your internet address, under their own terms.
 
    Updates. When you press Play, the launcher checks GitHub for a newer version of the mod and of itself, and
-   installs it, so everyone plays the same version.
+   installs it, so everyone plays the same version. The mod for your own Minecraft launcher also asks GitHub for a
+   newer version when the game starts; you can switch that off in the settings. It downloads one only if you say yes,
+   and puts it in the old file's place once the game is closed.
 
    Playing with friends. One player's game is the host. If the host turns on "Let friends in", the game asks the
    host's own router to open a way in (UPnP); it is off until turned on and closes again after an hour. Friends who
