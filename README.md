@@ -34,12 +34,12 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 | | The launcher | The mod file |
 |---|---|---|
 | | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.6.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.6.jar)** |
-| Best for | Most players. Nothing to set up. | You want to stay signed in, in the Minecraft Launcher you have. |
+| Best for | Most players. Nothing to set up. | You want to use the Minecraft Launcher you have. |
 | Size | 302 MB, and about 700 MB more at the first start | 299 MB, everything inside |
 | Runs on | Windows 10 or 11, 64-bit | Minecraft 26.3 with Fabric, NeoForge, Forge or Quilt. Mac and Linux are not tested. |
 | Other mods | None are loaded, so nothing can get in the way. | Please take yours out for this one. |
 | New versions | It brings them by itself when you press Play. | From 0.1.6 on the game asks you and brings them if you say yes. From 0.1.5 or older, put this file in by hand once. |
-| Signing in | Each time you open it, for now. | You stay signed in, as always. |
+| Signing in | Once. You stay signed in. | You stay signed in, as always. |
 
 **You need** your own copy of Minecraft: Java Edition, about 8 GB of memory (better 16) and about 2 GB of free space. There is no way to play without Minecraft.
 
@@ -140,9 +140,9 @@ Mod Edition with nothing to set up. Choose a folder, sign in, press Play.
 
 - **Our own loader inside.** It loads The Unraveled and nothing else. No other mod can get in the way.
 - **Leaves your Minecraft alone.** The game gets a folder of its own. Your normal Minecraft, its mods and its worlds stay as they are.
-- **Keeps no sign-in.** You sign in on Microsoft's own page. We never see your password, and your sign-in is forgotten when the launcher closes.
+- **Sign in once.** You sign in once on Microsoft's own page and stay signed in. We never see your password. What keeps you signed in stays on your computer, encrypted by Windows, and only ever goes to Microsoft. Remove the account in the launcher and it is deleted.
 
-> **We're sorry about signing in every time.** The sign-in access our launcher was given is for one that forgets you when it closes. We've asked for access that lets it remember you. Until we get a yes, we keep to what we were given, because that protects your account. If it bothers you, [play the mod file from your normal Minecraft Launcher](#the-mod-in-your-own-minecraft-launcher) instead.
+> **No more signing in every time.** Mojang approved our request on December 22, 2026: since launcher 0.3.3 you sign in once and stay signed in. If you have our launcher, press Play: it updates itself first and asks you one last time.
 
 ## The game
 
@@ -209,7 +209,7 @@ Take out all other mods first. In our launcher, open Settings and press Repair: 
 
 ### Your account and your data
 
-We never see your password. Our launcher forgets your sign-in the moment you close it, and it never reaches us. We collect nothing about you: no statistics, no tracking, no ads. Every account must own the game.
+We never see your password. What keeps you signed in to our launcher stays on your computer, encrypted by Windows, and never reaches us. We collect nothing about you: no statistics, no tracking, no ads. Every account must own the game.
 
 ### Terms
 
@@ -217,7 +217,7 @@ Free to play, and free to record and stream with credit: "The Unraveled by Weave
 
 ## Progress
 
-<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament rebuilt: the place, the rounds, its machines<br>✅ The Unraveled, the Frayed, the Hunt, the Thermal Subject and the Needle Matriarch<br>✅ The four characters and all 88 weapons<br>🧵 Menus and screens, drawn anew<br>▫️ Full movement, voices, music and the story quest tied together<br>▫️ The Vanguard, the Spindle Warden's last pieces and the special weapons<br>▫️ A first version to play from start to end<br>▫️ Mourning Relay<br>▫️ Accounts, online play and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>✅ VR from start to finish on a PC headset<br>▫️ Chapter III<br>▫️ VR on more headsets, scopes that zoom</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>🧵 Asking for permission to keep you signed in<br>✅ First release<br>▫️ Sign in once and stay signed in</td></tr></table>
+<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament rebuilt: the place, the rounds, its machines<br>✅ The Unraveled, the Frayed, the Hunt, the Thermal Subject and the Needle Matriarch<br>✅ The four characters and all 88 weapons<br>🧵 Menus and screens, drawn anew<br>▫️ Full movement, voices, music and the story quest tied together<br>▫️ The Vanguard, the Spindle Warden's last pieces and the special weapons<br>▫️ A first version to play from start to end<br>▫️ Mourning Relay<br>▫️ Accounts, online play and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>✅ VR from start to finish on a PC headset<br>▫️ Chapter III<br>▫️ VR on more headsets, scopes that zoom</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>✅ First release<br>✅ Sign in once and stay signed in</td></tr></table>
 
 ✅ done · 🧵 being worked on · ▫️ later. No dates until we're sure of them.
 

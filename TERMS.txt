@@ -1,4 +1,4 @@
-THE UNRAVELED - END-USER TERMS (version 1.1)
+THE UNRAVELED - END-USER TERMS (version 1.2)
 
 DRAFT FOR LEGAL REVIEW. This text was written by the project team, not by a lawyer.
 
@@ -23,8 +23,8 @@ By installing or using the Software you accept these terms. If you do not accept
 
 2. WHAT YOU MAY DO
 
-   You may download the Software free of charge and use it on your own computers, alone or with friends, for your own
-   personal, non-commercial use.
+   You may download the Software free of charge and use it on your own computers and headsets, alone or with friends,
+   for your own personal, non-commercial use.
 
    You may record, stream and share videos, screenshots and pictures of the Software, including on channels that earn
    money from advertising or donations, as long as:
@@ -49,15 +49,19 @@ By installing or using the Software you accept these terms. If you do not accept
 4. SIGNING IN AND YOUR DATA
 
    Signing in. Our launcher and our headset app sign you in on Microsoft's own sign-in page. We never see your
-   password. The sign-in keys live only in the app's memory while it is open, are sent only to Microsoft, Xbox and
-   Minecraft's services to check that your account owns Minecraft and to play, and are gone when you close it.
-   They never reach us. While you play, Minecraft itself uses them with Mojang's services under Mojang's terms.
+   password. The keys to play live only in the app's memory while it is open and are sent only to Microsoft, Xbox and
+   Minecraft's services, to check that your account owns Minecraft and to play. So that you sign in only once,
+   Microsoft's renewal key is kept on your own computer or headset, encrypted by its operating system. It is sent only
+   to Microsoft, and it is deleted when you remove the account in our launcher or sign out in our headset app.
+   None of this ever reaches us. While you play, Minecraft itself uses them with Mojang's services under Mojang's terms.
 
    What stays on your computer. Everything is kept in the game folder you choose (normally %APPDATA%\The Unraveled):
    Minecraft's files, the Java runtime, the mod, your Minecraft player name and public player id (so the launcher can
    list your accounts), and, for each account, your progress, loadouts, settings, keys and your own maps. Minecraft
    writes its own logs and crash reports there too. On a headset, the headset app keeps the same things on the
-   headset. Nothing of it is sent to us. Removing the game keeps your progress, maps and settings.
+   headset. Nothing of it is sent to us. Removing the game keeps your progress, maps and
+   settings: on a headset, the app keeps a spare copy of them in the headset's Documents folder, which stays when the app
+   is removed, and "Bring back my progress" puts it back once you have chosen that folder.
 
    What we collect. Nothing: we run no account server, collect no statistics, show no ads in the Software and do no
    tracking. Minecraft's own data collection is Mojang's, under Mojang's terms.
@@ -65,12 +69,14 @@ By installing or using the Software you accept these terms. If you do not accept
    Where the launcher connects. Microsoft, Xbox and Minecraft's sign-in and account services; Mojang's servers, for
    Minecraft and its Java runtime; Fabric's and Maven Central's servers, for the libraries the mod loader needs; and
    The Unraveled's page on GitHub, for updates, which the mod asks as well. The headset app connects to the same
-   sign-in services and to Mojang's servers. Those places can see your internet address, under their own terms.
+   places as the launcher. Those places can see your internet address, under their own terms.
 
    Updates. When you press Play, the launcher checks GitHub for a newer version of the mod and of itself, and
    installs it, so everyone plays the same version. The mod for your own Minecraft launcher also asks GitHub for a
    newer version when the game starts; you can switch that off in the settings. It downloads one only if you say yes,
-   and puts it in the old file's place once the game is closed.
+   and puts it in the old file's place once the game is closed. The headset app updates the mod when you press Play,
+   and itself before you sign in, once you have allowed that in the headset. If you got the headset app from Meta's
+   library, Meta updates the app itself.
 
    Playing with friends. One player's game is the host. If the host turns on "Let friends in", the game asks the
    host's own router to open a way in (UPnP); it is off until turned on and closes again after an hour. Friends who
@@ -81,14 +87,19 @@ By installing or using the Software you accept these terms. If you do not accept
    Some parts belong to others and keep their own licences, which these terms do not change:
    - in the mod: the fonts Inter and Marcellus (SIL Open Font License), LWJGL, OpenXR, Opus and jsoncpp; their
      licences are in the mod's licenses folder;
-   - in the headset app: the OpenXR loader, SDL, LWJGL, OpenJDK (GNU GPL v2 with the Classpath Exception), jsoncpp,
-     the fonts Inter and Marcellus, and small open libraries from the Termux project; their licences come with the
-     app. The headset app's sign-in and VR are our own;
-   - fetched by the launcher from their makers, not shipped by us: Mixin, MixinExtras, ASM, the Java runtime and
-     Minecraft itself.
+   - in the headset app: OpenJDK (GNU GPL v2 with the Classpath Exception); OpenAL Soft and libiconv (GNU LGPL),
+     each a separate library, unchanged; the OpenXR loader, SDL, LWJGL, libffi, stb, Vulkan Memory Allocator,
+     FreeType, fmt, PFFFT, shaderc, glslang, SPIRV-Tools, SPIRV-Headers, SPIRV-Cross, Opus, jsoncpp, libjpeg-turbo,
+     Little CMS, zlib, the Android C++ library, two small libraries of the Termux project (libandroid-shmem and
+     libandroid-spawn), and the fonts Inter and Marcellus. Their licences, and where their source is, come with the
+     app. Your rights to those parts under their own licences are not limited by section 3. The headset app's
+     sign-in and VR are our own;
+   - fetched by the launcher and the headset app from their makers, not shipped by us: Mixin, MixinExtras,
+     ASM and Minecraft itself, and on the PC the Java runtime.
    Our models and art are made by us; some characters were brought to life from concept sheets drawn for us with
    ChatGPT. Our sounds are our own, or our own mixes of recordings that are free for any use (CC0 or public
-   domain). Our songs and character voice lines were made by us with Suno.
+   domain). Our songs are by Zeref843, ChatGPT (AI) and Suno (AI). Our character voice lines were made by us with
+   Suno.
 
    Weapons carry the names of real-world firearms. Those names belong to their owners. The Software is not made,
    approved or endorsed by any of them, and we have no connection with them.
