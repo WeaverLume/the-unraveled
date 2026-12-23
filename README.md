@@ -1,7 +1,7 @@
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
-<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.6.jar">⬇ Download the mod</a></h3>
+<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.7.jar">⬇ Download the mod</a></h3>
 <p align="center"><a href="https://the-unraveled.com">Website</a> · <a href="https://the-unraveled.com/play/">How to play</a> · <a href="https://the-unraveled.com/progress/">Progress</a> · <a href="https://the-unraveled.com/terms/">Terms</a> · <a href="https://weaverlume.com/contact/">Write to us</a></p>
 
 | On this page | |
@@ -33,7 +33,7 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 
 | | The launcher | The mod file |
 |---|---|---|
-| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.6.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.6.jar)** |
+| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.7.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.7.jar)** |
 | Best for | Most players. Nothing to set up. | You want to use the Minecraft Launcher you have. |
 | Size | 302 MB, and about 700 MB more at the first start | 299 MB, everything inside |
 | Runs on | Windows 10 or 11, 64-bit | Minecraft 26.3 with Fabric, NeoForge, Forge or Quilt. Mac and Linux are not tested. |
@@ -191,7 +191,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 Minecraft can't load any mod on its own. It needs a small free program called a mod loader, once. That is the only other thing you install.
 
-1. Download **unraveled-0.1.6.jar**.
+1. Download **unraveled-0.1.7.jar**.
 2. Get one loader for **Minecraft 26.3** and run its installer. If you don't know which, take [Fabric](https://fabricmc.net/use/installer/): choose 26.3 and press Install. [NeoForge](https://neoforged.net/), Forge and Quilt work just as well. You do **not** need Fabric API.
 3. Press the Windows key and R together, type `%appdata%\.minecraft` and press Enter. Open the folder **mods** there, or make one with that name.
 4. Put our file into it. If other mods are in there, move them somewhere else first. It should be the only file.
