@@ -67,13 +67,13 @@ Two story maps, and a third one built. 88 weapons, every one our own. 11 Threads
 | **Throwables and gear** | Lethals, tacticals, special equipment, a shield you build yourself, and power-ups that can turn a lost round. |
 | **Strands** | Raise your weapon's Thread Integrity, then sew in one of 10 Imprints: fire, frost, lightning, gravity and more. |
 
-<table><tr><td width="50%"><img src="images/machines.webp" width="100%" alt="The machines of Buried Testament."></td><td width="50%"><img src="images/reception.webp" width="100%" alt="The reception of the facility in Buried Testament."></td></tr></table>
+<img src="images/s_machines.webp" width="100%" alt="The machines of Buried Testament.">
 
 ### Two maps, two long stories
 
 <table><tr>
-<td width="50%" valign="top"><img src="images/pit.webp" width="100%" alt="The pit in Buried Testament."><br><sub>CHAPTER I · DISCOVERY</sub><br><strong>Buried Testament</strong><br>A facility that should have stayed shut. Bring back its power, find the staff, survive four trials, and go down to what is waiting.</td>
-<td width="50%" valign="top"><img src="images/relay_bridge.webp" width="100%" alt="A bridge between two towers above the clouds in Mourning Relay."><br><sub>CHAPTER II · TRANSMISSION</sub><br><strong>Mourning Relay</strong><br>Towers above the clouds, with lifts, ziplines and jumps between the roofs. Tune the masts, build the power switch, and answer what is calling.</td>
+<td width="50%" valign="top"><img src="images/s_reception.webp" width="100%" alt="The reception of Buried Testament."><br><sub>CHAPTER I · DISCOVERY</sub><br><strong>Buried Testament</strong><br>A facility that should have stayed shut. Bring back its power, find the staff, survive four trials, and go down to what is waiting.</td>
+<td width="50%" valign="top"><img src="images/s_relay.webp" width="100%" alt="The relay tower of Mourning Relay, above the clouds."><br><sub>CHAPTER II · TRANSMISSION</sub><br><strong>Mourning Relay</strong><br>Towers above the clouds, with lifts, ziplines and jumps between the roofs. Tune the masts, build the power switch, and answer what is calling.</td>
 </tr></table>
 
 Parts, puzzles and what the Spool gives you change from match to match.
@@ -81,6 +81,8 @@ Parts, puzzles and what the Spool gives you change from match to match.
 ### The next map: built, not out yet
 
 <img src="images/m_wilted.webp" width="100%" alt="The Unraveled before a waterfall in Wilted Sanctuary.">
+
+<table><tr><td width="50%"><img src="images/s_wilted_village.webp" width="100%" alt="The village of Wilted Sanctuary."></td><td width="50%"><img src="images/s_wilted_yard.webp" width="100%" alt="The training yard of Wilted Sanctuary."></td></tr></table>
 
 **Wilted Sanctuary, Chapter III.** A quiet valley in Japan where Akihiro was once taught, now overgrown and fed with corrupted Aetherium. It is being tested and can't be downloaded yet. With it come the Papermaws, the RPK and the Galil, a new Thread, three traps, fire modes for 27 guns, and water of our own.
 
