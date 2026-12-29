@@ -1,14 +1,14 @@
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
-<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.12.jar">⬇ Download the mod</a></h3>
+<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.13.jar">⬇ Download the mod</a></h3>
 <p align="center"><a href="https://the-unraveled.com">Website</a> · <a href="https://the-unraveled.com/play/">How to play</a> · <a href="https://the-unraveled.com/progress/">Progress</a> · <a href="https://the-unraveled.com/terms/">Terms</a> · <a href="https://weaverlume.com/contact/">Write to us</a></p>
 
 | On this page | |
 |---|---|
 | [Download](#download) | The launcher or the mod file |
-| [Mod Edition](#mod-edition) | Two maps inside Minecraft: Java Edition |
-| [Play it in VR](#play-it-in-vr) | From start to finish, every gun loaded by hand |
+| [Mod Edition](#mod-edition) | Three maps inside Minecraft: Java Edition |
+| [Play it in VR](#play-it-in-vr) | On a PC headset, every gun loaded by hand |
 | [The launcher](#the-launcher) | Nothing to set up |
 | [The game](#the-game) | Our own engine, being built |
 | [Wonder weapons](#wonder-weapons) | All seven of them |
@@ -18,7 +18,7 @@
 
 ## Download
 
-Two ways in. It is the same game in both, it is free, and both maps are inside.
+Two ways in. It is the same game in both, it is free, and all three maps are inside.
 
 > [!WARNING]
 > **Flashing lights.** If you have epilepsy or are sensitive to flashing lights, please read this first. Flickering lamps, lightning, muzzle flashes, explosions and bright electrical effects happen throughout the game. There is no setting yet that turns all of them off.
@@ -34,9 +34,9 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 
 | | The launcher | The mod file |
 |---|---|---|
-| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.12.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.12.jar)** |
+| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.13.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.13.jar)** |
 | Best for | Most players. Nothing to set up. | You want to use the Minecraft Launcher you have. |
-| Size | 309 MB, and about 700 MB more at the first start | 306 MB, everything inside |
+| Size | 364 MB, and about 700 MB more at the first start | 361 MB, everything inside |
 | Runs on | Windows 10 or 11, 64-bit | Minecraft 26.3 with Fabric, NeoForge, Forge or Quilt. Mac and Linux are not tested. |
 | Other mods | None are loaded, so nothing can get in the way. | Please take yours out for this one. |
 | New versions | It brings them by itself when you press Play. | From 0.1.6 on the game asks you and brings them if you say yes. From 0.1.5 or older, put this file in by hand once. |
@@ -50,7 +50,7 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 
 We can give you that same experience, with full mod support coming soon.
 
-Two story maps, and a third one built. 88 weapons, every one our own. 11 Threads, 10 Weaves, wonder weapons, bosses, loadouts, Prestige. Alone or with friends.
+Three story maps. 90 weapons, every one our own. 11 Threads and one more that only grows in Wilted Sanctuary, 10 Weaves, wonder weapons, bosses, loadouts, Prestige. Alone or with friends.
 
 <img src="images/play.webp" width="100%" alt="A match on Mourning Relay: the Unraveled on a roof under the torn sky, a pistol in hand.">
 
@@ -62,14 +62,14 @@ Two story maps, and a third one built. 88 weapons, every one our own. 11 Threads
 |---|---|
 | **Fractures** | Our rounds. Every one brings more of them, faster and harder, with special rounds and mini-bosses in between. |
 | **Fragments, walls and the Spool** | Earn Fragments by fighting and boarding up. Buy weapons off the wall, open the next door, or gamble at the Spool for any of our 70 guns. |
-| **Threads** | Our perks: 11 on the maps, and 11 more you can use in maps of your own. Each has three levels: Bound, Reinforced, Interwoven. Finish the right pair and a Synergy wakes up. |
+| **Threads** | Our perks: 11 on the maps, one more only in Wilted Sanctuary, and 11 you can use in maps of your own. Each has three levels: Bound, Reinforced, Interwoven. Finish the right pair and a Synergy wakes up. |
 | **10 Weaves** | One big power that charges as you fight. Slow time where you look, weave a dome nobody can be hurt in, cut a line through the crowd, or sew a mark and be back there at once. |
 | **Throwables and gear** | Lethals, tacticals, special equipment, a shield you build yourself, and power-ups that can turn a lost round. |
 | **Strands** | Raise your weapon's Thread Integrity, then sew in one of 10 Imprints: fire, frost, lightning, gravity and more. |
 
 <img src="images/s_machines.webp" width="100%" alt="The machines of Buried Testament.">
 
-### Two maps, two long stories
+### Three maps, three long stories
 
 <table><tr>
 <td width="50%" valign="top"><img src="images/s_reception.webp" width="100%" alt="The reception of Buried Testament."><br><sub>CHAPTER I · DISCOVERY</sub><br><strong>Buried Testament</strong><br>A facility that should have stayed shut. Bring back its power, find the staff, survive four trials, and go down to what is waiting.</td>
@@ -78,13 +78,13 @@ Two story maps, and a third one built. 88 weapons, every one our own. 11 Threads
 
 Parts, puzzles and what the Spool gives you change from match to match.
 
-### The next map: built, not out yet
+### New: Wilted Sanctuary, Chapter III
 
 <img src="images/m_wilted.webp" width="100%" alt="The Unraveled before a waterfall in Wilted Sanctuary.">
 
 <table><tr><td width="50%"><img src="images/s_wilted_village.webp" width="100%" alt="The village of Wilted Sanctuary."></td><td width="50%"><img src="images/s_wilted_yard.webp" width="100%" alt="The training yard of Wilted Sanctuary."></td></tr></table>
 
-**Wilted Sanctuary, Chapter III.** A quiet valley in Japan where Akihiro was once taught, now overgrown and fed with corrupted Aetherium. It is being tested and can't be downloaded yet. With it come the Papermaws, the RPK and the Galil, a new Thread, three traps, fire modes for 27 guns, and water of our own.
+**Wilted Sanctuary, Chapter III.** A quiet valley in Japan where Akihiro was once taught, now overgrown and fed with corrupted Aetherium. Follow what still lives there, and find out what became of its guardian. With it come five Unraveled of its own, the Papermaws out of the sky, the Kitsune Genome Synthesizer, the RPK and the Galil, a new Thread, three traps, fire modes for 27 guns, a new map page, and water of our own.
 
 ### Follow The Threads
 
@@ -100,7 +100,7 @@ What you earn stays with you, match after match.
 
 | | |
 |---|---|
-| **224 Fibers** | Seven for every Thread and every Weave. Equip one major and three minor. |
+| **231 Fibers** | Seven for every Thread and every Weave. Equip one major and three minor. |
 | **16 Skills** | Four branches: Weapons, Equipment, Survival and Aetherium. Take one from each into a match. |
 | **Research Notes** | Earned by sealing Fractures, bringing down the big ones and winning. You choose what to unravel next. |
 | **55 levels, 10 Prestiges** | Prestige never takes anything away from you. |
@@ -109,7 +109,7 @@ What you earn stays with you, match after match.
 
 ### Build it, earn it, fire it
 
-- **[Wonder weapons](#wonder-weapons).** Two in Buried Testament and three in Mourning Relay. None of those come out of a box. You earn them.
+- **[Wonder weapons](#wonder-weapons).** Two in Buried Testament, three in Mourning Relay and one in Wilted Sanctuary. None of those come out of a box. You earn them.
 - **The Threading Station.** Find the parts, different places every match, and build: the WovenGuard shield, the R.E.E.L.-1 drone, the Threadstep Anchor that throws you across the rooftops.
 - **R.E.E.L.-1.** A drone with a mind of its own. It flies with you, fights with you, and picks you up when you go down.
 
@@ -121,12 +121,12 @@ What you earn stays with you, match after match.
 - **Mini-map and big map.** They draw themselves, floor by floor. Mark what you see for the whole team.
 - **Full controller support.** Switch at any time, with gyro, light and triggers on PlayStation pads.
 - **Build your own maps.** The Loom is our map editor, in the game.
-- **[Play it in VR](#play-it-in-vr).** From start to finish on a PC headset, with every gun loaded by hand.
+- **[Play it in VR](#play-it-in-vr).** On a PC headset, with every gun loaded by hand. Wilted Sanctuary hasn't been tried in a headset yet.
 - **Free.** We sell nothing in it and show no ads.
 
 ## Play it in VR
 
-VR is built into Mod Edition for PC headsets, and you can play it from start to finish. Every gun is in your own hands and loads the way it really would. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
+VR is built into Mod Edition for PC headsets. Every gun is in your own hands and loads the way it really would. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
 
 - **Your own hands.** Hold the gun in one hand and steady it with the other. With both hands on it, it kicks less and points where your hands point.
 - **Every gun loaded by hand.** Pull the old magazine out, push in a fresh one from your hip and rack the gun where it is really racked. Work the pump, the lever or the bolt, break open a double barrel, fill a revolver. On a belt-fed machine gun you open the cover, change the box, lay the belt in, lock the top down and rack it. A small label on the gun shows the next step, and one setting gives you a reload button instead.
@@ -139,7 +139,7 @@ VR is built into Mod Edition for PC headsets, and you can play it from start to 
 - **Smoother since 0.1.4.** The game now prepares the world once for both eyes instead of twice, which takes a lot of work off your processor. VR follows your graphics setting, OpenGL or Vulkan.
 - **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset. Raise your left hand to see what every button does.
 
-> **Honestly:** Zeref843, who makes the game, has played this version from start to finish in a headset. That was one player on one PC, with a Quest 3 through SteamVR and OpenGL. Vulkan we have checked only with a pretend headset. Other headsets are not tested, and neither is a match between someone in a headset and someone without. Scopes don't zoom in VR yet. Over Wi-Fi there can be lag, and a busy graphics card makes it worse. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
+> **Honestly:** Zeref843, who makes the game, has played an earlier version, 0.1.4, from start to finish in a headset. That was one player on one PC, with a Quest 3 through SteamVR and OpenGL. Wilted Sanctuary has not been tried in a headset yet, so parts of it may not work right there. Vulkan we have checked only with a pretend headset. Other headsets are not tested, and neither is a match between someone in a headset and someone without. Scopes don't zoom in VR yet. Over Wi-Fi there can be lag, and a busy graphics card makes it worse. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
 
 ## The launcher
 
@@ -165,9 +165,9 @@ Every place stands where it stands in the mod. Everything in it is made anew: ro
 
 ## Wonder weapons
 
-Seven weapons nobody has carried before. Five are out now, two are built and still to come.
+Seven weapons nobody has carried before. Six are out now, one is built and still to come.
 
-<table><tr><td width="33%" valign="top"><img src="images/wonder_staff.webp" width="100%" alt="Aetherium Staff"><br><sub>BURIED TESTAMENT · OUT NOW</sub><br><strong>Aetherium Staff</strong><br>One staff, four elements: fire, ice, lightning and wind. Find its parts, win its Shards, and in the end it shows you what it really is.</td><td width="33%" valign="top"><img src="images/wonder_ex03.webp" width="100%" alt="EX-03"><br><sub>BURIED TESTAMENT · OUT NOW</sub><br><strong>EX-03</strong><br>It doesn't shoot Aetherium at them. It pulls it out of them. Three scientists died before they could finish it. You can.</td><td width="33%" valign="top"><img src="images/wonder_last_broadcast.webp" width="100%" alt="The Last Broadcast"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Last Broadcast</strong><br>A radio turned weapon. One wave for the whole room, or a signal that jumps from one of them to the next. Upgraded: <strong>The Final Frequency</strong>.</td></tr><tr><td width="33%" valign="top"><img src="images/wonder_skybreak.webp" width="100%" alt="The Skybreak"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Skybreak</strong><br>Gravity in your hands. It lifts them off the floor, winds them round one point and lets it all fall in. Upgraded: <strong>The Falling Heaven</strong>.</td><td width="33%" valign="top"><img src="images/wonder_severline.webp" width="100%" alt="The Severline"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Severline</strong><br>It fires threads that cut. Spin a web across a doorway and let them walk into it. Upgraded: <strong>The Unending Seam</strong>.</td><td width="33%" valign="top"><img src="images/wonder_synthesizer.webp" width="100%" alt="The Kitsune Genome Synthesizer"><br><sub>WILTED SANCTUARY · NOT OUT YET</sub><br><strong>The Kitsune Genome Synthesizer</strong><br>Half fox, half machine, and very much alive. It fires from its mouth, and it calls something that runs ahead of you.</td></tr><tr><td width="33%" valign="top"><img src="images/wonder_helix.webp" width="100%" alt="HELIX MK.II"><br><sub>A MAP STILL BEING BUILT · NOT OUT YET</sub><br><strong>HELIX MK.II</strong><br>Three thin, fast shots with one press, straight through everybody in line. The first wonder weapon you can only get from a weapon box.</td></tr></table>
+<table><tr><td width="33%" valign="top"><img src="images/wonder_staff.webp" width="100%" alt="Aetherium Staff"><br><sub>BURIED TESTAMENT · OUT NOW</sub><br><strong>Aetherium Staff</strong><br>One staff, four elements: fire, ice, lightning and wind. Find its parts, win its Shards, and in the end it shows you what it really is.</td><td width="33%" valign="top"><img src="images/wonder_ex03.webp" width="100%" alt="EX-03"><br><sub>BURIED TESTAMENT · OUT NOW</sub><br><strong>EX-03</strong><br>It doesn't shoot Aetherium at them. It pulls it out of them. Three scientists died before they could finish it. You can.</td><td width="33%" valign="top"><img src="images/wonder_last_broadcast.webp" width="100%" alt="The Last Broadcast"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Last Broadcast</strong><br>A radio turned weapon. One wave for the whole room, or a signal that jumps from one of them to the next. Upgraded: <strong>The Final Frequency</strong>.</td></tr><tr><td width="33%" valign="top"><img src="images/wonder_skybreak.webp" width="100%" alt="The Skybreak"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Skybreak</strong><br>Gravity in your hands. It lifts them off the floor, winds them round one point and lets it all fall in. Upgraded: <strong>The Falling Heaven</strong>.</td><td width="33%" valign="top"><img src="images/wonder_severline.webp" width="100%" alt="The Severline"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Severline</strong><br>It fires threads that cut. Spin a web across a doorway and let them walk into it. Upgraded: <strong>The Unending Seam</strong>.</td><td width="33%" valign="top"><img src="images/wonder_synthesizer.webp" width="100%" alt="The Kitsune Genome Synthesizer"><br><sub>WILTED SANCTUARY · OUT NOW</sub><br><strong>The Kitsune Genome Synthesizer</strong><br>Half fox, half machine, and very much alive. It fires from its mouth, and it calls something that runs ahead of you.</td></tr><tr><td width="33%" valign="top"><img src="images/wonder_helix.webp" width="100%" alt="HELIX MK.II"><br><sub>A MAP STILL BEING BUILT · NOT OUT YET</sub><br><strong>HELIX MK.II</strong><br>Three thin, fast shots with one press, straight through everybody in line. The first wonder weapon you can only get from a weapon box.</td></tr></table>
 
 ## What comes out of the dark
 
@@ -176,7 +176,7 @@ Every one of them is made of thread, metal and something that should have stayed
 <table>
 <tr><td width="25%" valign="top"><img src="images/unraveled.webp" width="100%" alt=""><br><strong>The Unraveled</strong><br>What is left of people, wound in cord and sewn shut.</td><td width="25%" valign="top"><img src="images/stalker.webp" width="100%" alt=""><br><strong>Reel Stalkers</strong><br>Reels on needle legs. When the Hunt begins, listen.</td><td width="25%" valign="top"><img src="images/ripper.webp" width="100%" alt=""><br><strong>Thread Rippers</strong><br>They run on all fours, and they don't run alone.</td><td width="25%" valign="top"><img src="images/singewick.webp" width="100%" alt=""><br><strong>Singewick</strong><br>Its head is a burning lantern. Everything it touches catches.</td></tr>
 <tr><td valign="top"><img src="images/buttonback.webp" width="100%" alt=""><br><strong>Buttonback</strong><br>Armour of buttons and quilt. What is under it is worse.</td><td valign="top"><img src="images/burstseam.webp" width="100%" alt=""><br><strong>Burstseam</strong><br>Sewn too tight, and filling up.</td><td valign="top"><img src="images/warden.webp" width="100%" alt=""><br><strong>The Spindle Warden</strong><br>Slow, heavy, patient. His hook is not slow.</td><td valign="top"><img src="images/thermal.webp" width="100%" alt=""><br><strong>The Thermal Subject</strong><br>Containment failed. It melts through where it doesn't fit.</td></tr>
-<tr><td valign="top"><img src="images/ringer.webp" width="100%" alt=""><br><strong>Dead Ringers</strong><br>Every line in Mourning Relay rings at once. Something on the other end wants an answer.</td><td valign="top"><img src="images/arbiter.webp" width="100%" alt=""><br><strong>The Aetherium Arbiter</strong><br>It heard the signal. Now it is standing on your roof.</td><td valign="top"><img src="images/papermaw.webp" width="100%" alt=""><br><strong>Papermaws</strong><br>Wings of old prayers, folded wrong. They come with Wilted Sanctuary.</td><td valign="top"><img src="images/guardian.webp" width="100%" alt=""><br><strong>The Guardian</strong><br>Ten tails under a violet moon. It comes with Wilted Sanctuary.</td></tr>
+<tr><td valign="top"><img src="images/ringer.webp" width="100%" alt=""><br><strong>Dead Ringers</strong><br>Every line in Mourning Relay rings at once. Something on the other end wants an answer.</td><td valign="top"><img src="images/arbiter.webp" width="100%" alt=""><br><strong>The Aetherium Arbiter</strong><br>It heard the signal. Now it is standing on your roof.</td><td valign="top"><img src="images/papermaw.webp" width="100%" alt=""><br><strong>Papermaws</strong><br>Wings of old prayers, folded wrong. In Wilted Sanctuary they come out of the sky.</td><td valign="top"><img src="images/guardian.webp" width="100%" alt=""><br><strong>The Guardian</strong><br>Ten tails under a violet moon. It guarded Wilted Sanctuary once.</td></tr>
 </table>
 
 ## The four
@@ -192,7 +192,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 ## An arsenal of our own
 
-**72 guns. 18 melee weapons. 13 attachments.** (The RPK and the Galil are built and not out yet.) From a trench rifle to a pair of giant shears. Every one built by us, with its own works, sound and feel.
+**72 guns. 18 melee weapons. 13 attachments.** From a trench rifle to a pair of giant shears. Every one built by us, with its own works, sound and feel.
 
 <img src="images/arsenal.webp" width="100%" alt="90 of our weapons side by side.">
 
@@ -209,7 +209,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 Minecraft can't load any mod on its own. It needs a small free program called a mod loader, once. That is the only other thing you install.
 
-1. Download **unraveled-0.1.12.jar**.
+1. Download **unraveled-0.1.13.jar**.
 2. Get one loader for **Minecraft 26.3** and run its installer. If you don't know which, take [Fabric](https://fabricmc.net/use/installer/): choose 26.3 and press Install. [NeoForge](https://neoforged.net/), Forge and Quilt work just as well. You do **not** need Fabric API.
 3. Press the Windows key and R together, type `%appdata%\.minecraft` and press Enter. Open the folder **mods** there, or make one with that name.
 4. Put our file into it. If other mods are in there, move them somewhere else first. It should be the only file.
@@ -235,7 +235,7 @@ Free to play, and free to record and stream with credit: "The Unraveled by Weave
 
 ## Progress
 
-<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament, from the first round to the ending<br>✅ Mourning Relay, rebuilt whole, with the Arbiter<br>✅ Wilted Sanctuary, rebuilt whole, with its boss<br>✅ Six wonder weapons, and 90 guns and melee weapons<br>✅ Full movement, voices and music<br>✅ Follow The Threads, research, loadouts and the lobby<br>✅ OpenGL and Vulkan<br>🧵 The last menus<br>🧵 Playing every map through and mending what we find<br>🧵 In a headset, with a PC and without one<br>▫️ The Loom, our map editor<br>▫️ Friends over the internet<br>▫️ Accounts and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Five wonder weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>✅ VR from start to finish on a PC headset<br>🧵 Wilted Sanctuary, Chapter III: built, being tested<br>🧵 A fourth map<br>▫️ VR on more headsets, scopes that zoom</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>✅ First release<br>✅ Sign in once and stay signed in</td></tr></table>
+<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament, from the first round to the ending<br>✅ Mourning Relay, rebuilt whole, with the Arbiter<br>✅ Wilted Sanctuary, rebuilt whole, with its boss<br>✅ Six wonder weapons, and 90 guns and melee weapons<br>✅ Full movement, voices and music<br>✅ Follow The Threads, research, loadouts and the lobby<br>✅ OpenGL and Vulkan<br>🧵 The last menus<br>🧵 Playing every map through and mending what we find<br>🧵 In a headset, with a PC and without one<br>▫️ The Loom, our map editor<br>▫️ Friends over the internet<br>▫️ Accounts and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Six wonder weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>✅ VR on a PC headset<br>✅ Wilted Sanctuary, its boss and its ending<br>🧵 A fourth map<br>▫️ VR in Wilted Sanctuary, on more headsets, scopes that zoom</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>✅ First release<br>✅ Sign in once and stay signed in</td></tr></table>
 
 ✅ done · 🧵 being worked on · ▫️ later. No dates until we're sure of them.
 
