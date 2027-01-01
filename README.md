@@ -1,8 +1,8 @@
 <p align="center"><a href="https://the-unraveled.com"><img src="images/hero.webp" width="100%" alt="The four characters of The Unraveled, standing together with their weapons."></a></p>
 <p align="center"><strong>The dead are made of thread, and they keep coming.</strong><br>Hold out, alone or with friends, and take the story apart piece by piece.</p>
 
-<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/{{jar}}">⬇ Download the mod</a></h3>
-<p align="center"><a href="https://the-unraveled.com">Website</a> · <a href="https://the-unraveled.com/play/">How to play</a> · <a href="https://the-unraveled.com/progress/">Progress</a>{{top}} · <a href="https://the-unraveled.com/terms/">Terms</a> · <a href="https://weaverlume.com/contact/">Write to us</a></p>
+<h3 align="center"><a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe">⬇ Download the launcher</a> &nbsp;·&nbsp; <a href="https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.13.jar">⬇ Download the mod</a></h3>
+<p align="center"><a href="https://the-unraveled.com">Website</a> · <a href="https://the-unraveled.com/play/">How to play</a> · <a href="https://the-unraveled.com/progress/">Progress</a> · <a href="https://the-unraveled.com/terms/">Terms</a> · <a href="https://weaverlume.com/contact/">Write to us</a></p>
 
 | On this page | |
 |---|---|
@@ -23,8 +23,8 @@ Two ways in. It is the same game in both, it is free, and all three maps are ins
 > [!WARNING]
 > **Flashing lights.** If you have epilepsy or are sensitive to flashing lights, please read this first. Flickering lamps, lightning, muzzle flashes, explosions and bright electrical effects happen throughout the game. There is no setting yet that turns all of them off.
 
-> [!NOTE]
-> **Some enemies can spin on the spot. We are working on it.** In versions up to 0.1.13, some bosses and other enemies can spin on the spot in the middle of a fight. All of us are working on the fix, and it comes with the next release.
+> [!CAUTION]
+> **Warning: some enemies are broken right now. We are working on it.** In every version up to 0.1.13, some bosses and other enemies can spin on the spot in the middle of a fight, whether you play with our launcher or the mod file. All of us are working on the fix, and it comes with the next release.
 
 > [!IMPORTANT]
 > **Did you download the launcher before December 20, 2026?** Please download it once more. The first one has no way to update. This one brings new versions by itself when you press Play, the mod and the launcher too. Your progress stays.
@@ -37,15 +37,15 @@ That was our mistake. We're sorry to everyone who now has to download it a secon
 
 | | The launcher | The mod file |
 |---|---|---|
-| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[{{jar}}](https://github.com/WeaverLume/the-unraveled/releases/latest/download/{{jar}})** |
+| | **[The-Unraveled-Launcher.exe](https://github.com/WeaverLume/the-unraveled/releases/latest/download/The-Unraveled-Launcher.exe)** | **[unraveled-0.1.13.jar](https://github.com/WeaverLume/the-unraveled/releases/latest/download/unraveled-0.1.13.jar)** |
 | Best for | Most players. Nothing to set up. | You want to use the Minecraft Launcher you have. |
-| Size | {{exe_size}}, and about 700 MB more at the first start | {{jar_size}}, everything inside |
+| Size | 364 MB, and about 700 MB more at the first start | 361 MB, everything inside |
 | Runs on | Windows 10 or 11, 64-bit | Minecraft 26.3 with Fabric, NeoForge, Forge or Quilt. Mac and Linux are not tested. |
 | Other mods | None are loaded, so nothing can get in the way. | Please take yours out for this one. |
 | New versions | It brings them by itself when you press Play. | From 0.1.6 on the game asks you and brings them if you say yes. From 0.1.5 or older, put this file in by hand once. |
 | Signing in | Once. You stay signed in. | You stay signed in, as always. |
 
-{{stores}}**You need** your own copy of Minecraft: Java Edition, about 8 GB of memory (better 16) and about 2 GB of free space. There is no way to play without Minecraft.
+**You need** your own copy of Minecraft: Java Edition, about 8 GB of memory (better 16) and about 2 GB of free space. There is no way to play without Minecraft.
 
 ## Mod Edition
 
@@ -127,7 +127,24 @@ What you earn stays with you, match after match.
 - **[Play it in VR](#play-it-in-vr).** On a PC headset, with every gun loaded by hand. Wilted Sanctuary hasn't been tried in a headset yet.
 - **Free.** We sell nothing in it and show no ads.
 
-{{vr}}## The launcher
+## Play it in VR
+
+VR is built into Mod Edition for PC headsets. Every gun is in your own hands and loads the way it really would. You don't need another VR mod, and nobody you play with needs a headset: it is made so that players with and without one share the same match.
+
+- **Your own hands.** Hold the gun in one hand and steady it with the other. With both hands on it, it kicks less and points where your hands point.
+- **Every gun loaded by hand.** Pull the old magazine out, push in a fresh one from your hip and rack the gun where it is really racked. Work the pump, the lever or the bolt, break open a double barrel, fill a revolver. On a belt-fed machine gun you open the cover, change the box, lay the belt in, lock the top down and rack it. A small label on the gun shows the next step, and one setting gives you a reload button instead.
+- **Weapons on your body.** Every weapon has its own place: one gun at your right hip, one over your shoulder and, with the Armory Knot, a third at your left hip. The staff and the EX-03 hang on your back at their full size, and you hold them with both hands. Turn a gun to your eyes and you can read its ammo on the side.
+- **The world by hand.** Pull the levers down. Turn the valves hand over hand. Lift doors or pull them apart, push debris over and tear knots open.
+- **Reach out and take it.** Grab parts, weapons off the wall, ziplines and a fallen teammate. Poke the lift's button. Reach for R.E.E.L.-1 and it comes to your hand.
+- **Throw, stab, shove.** Swing your arm and let go, and a grenade flies the way you threw it. Draw the knife from your chest. Block and bash with the WovenGuard.
+- **No flat screen.** The map, your health and your ammo hang around you in the room. Marks stand in the world itself, and you can read your health off your forearm like a watch.
+- **Easy or real.** Three presets: Comfortable, Balanced and Realistic. Turning, recoil, reloading, throwing and more can each be set on their own.
+- **Smoother since 0.1.4.** The game now prepares the world once for both eyes instead of twice, which takes a lot of work off your processor. VR follows your graphics setting, OpenGL or Vulkan.
+- **How to start it.** Connect your headset to your PC with SteamVR, Virtual Desktop or Meta Horizon Link. Then choose VR in the main menu or the pause menu and press Find my headset. Raise your left hand to see what every button does.
+
+> **Honestly:** Zeref843, who makes the game, has played an earlier version, 0.1.4, from start to finish in a headset. That was one player on one PC, with a Quest 3 through SteamVR and OpenGL. Wilted Sanctuary has not been tried in a headset yet, so parts of it may not work right there. Vulkan we have checked only with a pretend headset. Other headsets are not tested, and neither is a match between someone in a headset and someone without. Scopes don't zoom in VR yet. Over Wi-Fi there can be lag, and a busy graphics card makes it worse. It needs a PC and doesn't run on a Quest by itself. The flashing lights are much closer to your eyes in a headset, so please read that warning first.
+
+## The launcher
 
 Mod Edition with nothing to set up. Choose a folder, sign in, press Play.
 
@@ -153,7 +170,7 @@ Every place stands where it stands in the mod. Everything in it is made anew: ro
 
 Seven weapons nobody has carried before. Six are out now, one is built and still to come.
 
-{{wonders}}
+<table><tr><td width="33%" valign="top"><img src="images/wonder_staff.webp" width="100%" alt="Aetherium Staff"><br><sub>BURIED TESTAMENT · OUT NOW</sub><br><strong>Aetherium Staff</strong><br>One staff, four elements: fire, ice, lightning and wind. Find its parts, win its Shards, and in the end it shows you what it really is.</td><td width="33%" valign="top"><img src="images/wonder_ex03.webp" width="100%" alt="EX-03"><br><sub>BURIED TESTAMENT · OUT NOW</sub><br><strong>EX-03</strong><br>It doesn't shoot Aetherium at them. It pulls it out of them. Three scientists died before they could finish it. You can.</td><td width="33%" valign="top"><img src="images/wonder_last_broadcast.webp" width="100%" alt="The Last Broadcast"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Last Broadcast</strong><br>A radio turned weapon. One wave for the whole room, or a signal that jumps from one of them to the next. Upgraded: <strong>The Final Frequency</strong>.</td></tr><tr><td width="33%" valign="top"><img src="images/wonder_skybreak.webp" width="100%" alt="The Skybreak"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Skybreak</strong><br>Gravity in your hands. It lifts them off the floor, winds them round one point and lets it all fall in. Upgraded: <strong>The Falling Heaven</strong>.</td><td width="33%" valign="top"><img src="images/wonder_severline.webp" width="100%" alt="The Severline"><br><sub>MOURNING RELAY · OUT NOW</sub><br><strong>The Severline</strong><br>It fires threads that cut. Spin a web across a doorway and let them walk into it. Upgraded: <strong>The Unending Seam</strong>.</td><td width="33%" valign="top"><img src="images/wonder_synthesizer.webp" width="100%" alt="The Kitsune Genome Synthesizer"><br><sub>WILTED SANCTUARY · OUT NOW</sub><br><strong>The Kitsune Genome Synthesizer</strong><br>Half fox, half machine, and very much alive. It fires from its mouth, and it calls something that runs ahead of you.</td></tr><tr><td width="33%" valign="top"><img src="images/wonder_helix.webp" width="100%" alt="HELIX MK.II"><br><sub>A MAP STILL BEING BUILT · NOT OUT YET</sub><br><strong>HELIX MK.II</strong><br>Three thin, fast shots with one press, straight through everybody in line. The first wonder weapon you can only get from a weapon box.</td></tr></table>
 
 ## What comes out of the dark
 
@@ -180,7 +197,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 **72 guns. 18 melee weapons. 13 attachments.** From a trench rifle to a pair of giant shears. Every one built by us, with its own works, sound and feel.
 
-<img src="images/arsenal.webp" width="100%" alt="{{guns}} of our weapons side by side.">
+<img src="images/arsenal.webp" width="100%" alt="90 of our weapons side by side.">
 
 ## How to play
 
@@ -195,7 +212,7 @@ Each with their own voice, their own past, and something to say to the others.
 
 Minecraft can't load any mod on its own. It needs a small free program called a mod loader, once. That is the only other thing you install.
 
-1. Download **{{jar}}**.
+1. Download **unraveled-0.1.13.jar**.
 2. Get one loader for **Minecraft 26.3** and run its installer. If you don't know which, take [Fabric](https://fabricmc.net/use/installer/): choose 26.3 and press Install. [NeoForge](https://neoforged.net/), Forge and Quilt work just as well. You do **not** need Fabric API.
 3. Press the Windows key and R together, type `%appdata%\.minecraft` and press Enter. Open the folder **mods** there, or make one with that name.
 4. Put our file into it. If other mods are in there, move them somewhere else first. It should be the only file.
@@ -221,7 +238,9 @@ Free to play, and free to record and stream with credit: "The Unraveled by Weave
 
 ## Progress
 
-{{progress}}
+<table><tr><td width="33%" valign="top"><strong>The game</strong><br>✅ Our own engine, with light, sky, fire and sound<br>✅ Buried Testament, from the first round to the ending<br>✅ Mourning Relay, rebuilt whole, with the Arbiter<br>✅ Wilted Sanctuary, rebuilt whole, with its boss<br>✅ Six wonder weapons, and 90 guns and melee weapons<br>✅ Full movement, voices and music<br>✅ Follow The Threads, research, loadouts and the lobby<br>✅ OpenGL and Vulkan<br>🧵 The last menus<br>🧵 Playing every map through and mending what we find<br>🧵 In a headset, with a PC and without one<br>▫️ The Loom, our map editor<br>▫️ Friends over the internet<br>▫️ Accounts and true offline play</td><td width="33%" valign="top"><strong>Mod Edition</strong><br>✅ Buried Testament<br>✅ Mourning Relay, its boss and its ending<br>✅ All our own weapons<br>✅ Six wonder weapons<br>✅ Controllers<br>✅ One file for Fabric, NeoForge, Forge and Quilt<br>✅ Friends on different loaders play together<br>✅ First release<br>✅ VR on a PC headset<br>✅ Wilted Sanctuary, its boss and its ending<br>🧵 A fourth map<br>▫️ VR in Wilted Sanctuary, on more headsets, scopes that zoom</td><td width="33%" valign="top"><strong>The launcher</strong><br>✅ Sets itself up, checks and repairs every file<br>✅ Our own loader<br>✅ Sign-in on Microsoft's own page<br>✅ First release<br>✅ Sign in once and stay signed in</td></tr></table>
+
+✅ done · 🧵 being worked on · ▫️ later. No dates until we're sure of them.
 
 What happens week by week is on [the-unraveled.com/progress](https://the-unraveled.com/progress/).
 
